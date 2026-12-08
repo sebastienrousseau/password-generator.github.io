@@ -53,7 +53,7 @@ make serve    # build, then serve on http://127.0.0.1:8000
 | Path | What it holds |
 | :--- | :--- |
 | `_posts/` | The pages: English at the top level, `de/`, `es/` and `fr/` for the translations |
-| `_layouts/` | The `password-generator` theme from [ssg-themes.github.io](https://github.com/sebastienrousseau/ssg-themes.github.io); change it there and run `make theme-sync THEME_DIR=<ssg-themes>/themes/password-generator` |
+| `_layouts/` | The `password-generator` theme from [ssg-themes.github.io](https://github.com/sebastienrousseau/ssg-themes.github.io); change it there and run `make theme-sync THEME_DIR=<ssg-themes>/themes/passkey` |
 | `ssg.toml` | Site configuration, including the four locales |
 | `scripts/` | Post-build fixes and checks, run by `make build` |
 | `static/` | Files copied as they are: `BingSiteAuth.xml`, and `service-worker.js`, which retires the service worker of the previous site |

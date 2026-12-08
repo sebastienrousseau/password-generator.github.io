@@ -6,7 +6,7 @@ all: build
 help:
 	@echo "make build  - build the site into public/ and run every check"
 	@echo "make serve  - build, then serve public/ on http://127.0.0.1:8000"
-	@echo "make theme-sync THEME_DIR=<ssg-themes>/themes/password-generator - copy _layouts/ from the theme"
+	@echo "make theme-sync THEME_DIR=<ssg-themes>/themes/passkey - copy _layouts/ from the theme"
 	@echo "make clean  - remove build output"
 
 # contrast.py gates the colour tokens (WCAG AAA text, 3:1 UI); ssg's own
@@ -25,7 +25,7 @@ build:
 serve: build
 	python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 
-# The layouts come from themes/password-generator in ssg-themes.github.io.
+# The layouts come from themes/passkey in ssg-themes.github.io.
 # Copy them over _layouts/ and show what changed; CI runs the same
 # target against the commit pinned in quality-gate.yml.
 theme-sync:

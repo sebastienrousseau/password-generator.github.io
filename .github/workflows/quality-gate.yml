@@ -41,24 +41,24 @@ jobs:
       - name: Build and audit
         run: make build
 
-  # The layouts come from themes/password-generator in ssg-themes.github.io.
+  # The layouts come from themes/passkey in ssg-themes.github.io.
   # Check the theme out at a pinned commit and fail when the committed
   # _layouts/ differ from it, so a layout change made here without the
   # theme change (or the reverse) is caught in review. Bump THEME_SHA in
   # the same pull request that runs make theme-sync.
   #
-  # THEME_SHA is "pending" until themes/password-generator is published in
+  # THEME_SHA is "pending" until themes/passkey is published in
   # ssg-themes.github.io; until then the job says so and checks nothing.
   layouts-theme:
     name: Layouts match the theme
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      THEME_SHA: "1f67397c3187cbfb22f43d6c575ee9f36a6d3b08"
+      THEME_SHA: "7f0fc1d893c90505cf94d00d1262811616cf3993"
     steps:
       - name: Theme not published yet
         if: env.THEME_SHA == 'pending'
-        run: echo "::warning::THEME_SHA is pending until themes/password-generator is published in ssg-themes.github.io."
+        run: echo "::warning::THEME_SHA is pending until themes/passkey is published in ssg-themes.github.io."
 
       - name: Checkout Code
         if: env.THEME_SHA != 'pending'
@@ -78,8 +78,8 @@ jobs:
       - name: Diff _layouts/ against the theme
         if: env.THEME_SHA != 'pending'
         run: |
-          make theme-sync THEME_DIR=.theme/themes/password-generator
+          make theme-sync THEME_DIR=.theme/themes/passkey
           if ! git diff --exit-code -- _layouts || [ -n "$(git status --porcelain -- _layouts)" ]; then
-            echo "::error::_layouts/ differs from themes/password-generator at ${THEME_SHA}. Change the theme in ssg-themes.github.io, run make theme-sync, and bump THEME_SHA."
+            echo "::error::_layouts/ differs from themes/passkey at ${THEME_SHA}. Change the theme in ssg-themes.github.io, run make theme-sync, and bump THEME_SHA."
             exit 1
           fi

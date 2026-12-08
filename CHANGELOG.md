@@ -8,6 +8,10 @@ All notable changes to password-generator.pro are documented here.
 
 ### Changed
 
+- The layouts come from the renamed, brand-free `passkey` theme
+  (formerly `password-generator`) in ssg-themes.github.io. The product
+  copy the old layouts printed now lives in each page's front matter,
+  so the pages render as before.
 - The site is built with ssg 0.0.77 instead of VuePress 1. ssg is
   pinned in `mise.toml` and installed in CI from its release archive,
   checked against the published SHA-256. The Node.js toolchain
