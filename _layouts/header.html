@@ -36,6 +36,11 @@
       </nav>
 
       <div class="topbar-actions">
+        <!-- Search trigger slot: the generator puts its search button here.
+             Without it the button stays fixed over the language and mode
+             controls at desktop widths. -->
+        <span data-ssg-search></span>
+
         <!-- Each language links to this page in that language. -->
         <details class="lang-menu">
           <summary class="lang-toggle">

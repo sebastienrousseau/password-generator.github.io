@@ -54,7 +54,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     env:
-      THEME_SHA: "pending"
+      THEME_SHA: "1f67397c3187cbfb22f43d6c575ee9f36a6d3b08"
     steps:
       - name: Theme not published yet
         if: env.THEME_SHA == 'pending'
