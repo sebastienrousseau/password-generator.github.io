@@ -48,15 +48,18 @@ merge it into the main repo.
 #### Adding Code
 
 - Fork the repo.
-- Clone the the Password Generator Pro Website repo by running:
-  `git clone https://github.com/sebastienrousseau/password-generator-pro.github.io.github.io .git`
-- Install Node.js and PnPm if you haven't already, and run `pnpm install`. This
-  installs the required dependencies for building the the Password Generator
-  Pro.
-- Edit files in the `src/` folder. Don't edit any files in the `dist/` folder,
-  this is only for distribution builds, which are automated.
-- Run `npm run build` to trigger builds, and the new distribution files will
-  be in the `dist/` folder ready to go.
+- Clone the Password Generator Pro Website repo by running:
+  `git clone https://github.com/sebastienrousseau/password-generator.github.io.git`
+- Install [mise](https://mise.jdx.dev/) and run `mise install`, which
+  installs the pinned `ssg` release from `mise.toml`. Python 3.11 or newer
+  runs the build scripts.
+- Edit the pages in `_posts/` (English at the top level, German, Spanish
+  and French in `de/`, `es/` and `fr/`). The layouts in `_layouts/` come
+  from the `password-generator` theme in
+  [ssg-themes.github.io](https://github.com/sebastienrousseau/ssg-themes.github.io):
+  change them there, then run `make theme-sync`.
+- Run `make build` to build the site into `public/` and run every check.
+  Don't edit `public/`; it is generated.
 
 #### Fixing an Issue
 
