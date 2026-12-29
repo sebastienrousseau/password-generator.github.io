@@ -8,6 +8,9 @@ All notable changes to password-generator.pro are documented here.
 
 ### Changed
 
+- The Cloudflare Workers say what they are: `password-generator` is now `password-generator-site` and
+  `password-generator-preview` is now `password-generator-site-preview`. The route and the site are
+  unchanged.
 - The layouts come from the renamed, brand-free `passkey` theme
   (formerly `password-generator`) in ssg-themes.github.io. The product
   copy the old layouts printed now lives in each page's front matter,

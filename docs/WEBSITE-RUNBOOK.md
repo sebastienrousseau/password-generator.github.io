@@ -16,6 +16,9 @@ to serve: it 301s to `/about/`, a zone rule (today it answers 525, see
 the log).
 
 ## 1. Hosting and deploy
+- [x] Workers named by product and type
+  (2026-12-29: `password-generator` is now `password-generator-site` and `password-generator-preview` is now
+  `password-generator-site-preview`; earlier entries use the old names.)
 - [x] wrangler config: preview and env.production, route password-generator.pro/*
   (`wrangler.jsonc`: `password-generator-preview` on workers.dev,
   `env.production` `password-generator` with route
